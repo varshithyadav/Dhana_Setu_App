@@ -1,0 +1,12 @@
+<resources>
+        <string name="app_name">DhanaSetu</string>
+        <string name="loan_amount">Loan Amount</string>
+        <string name="interest_rate">Interest Rate (%)</string>
+        <string name="tenure">Tenure (months)</string>
+        <string name="calculate_emi">Calculate EMI</string>
+        <string name="emi_result_placeholder">Your EMI is: ₹0</string>
+        <string name="total_interest_placeholder">Total Interest: ₹0</string>
+        <string name="total_payment_placeholder">Total Payment: ₹0</string>
+        <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

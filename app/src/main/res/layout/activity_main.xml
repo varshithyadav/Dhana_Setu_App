@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+    <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#4D8E60"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/input_field_bg"
+        android:gravity="center_horizontal">
+
+        <!-- 🟡 Title TextView placed at the top -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select  Calculator"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 🔵 Grid of Calculator Buttons -->
+        <GridLayout
+            android:id="@+id/gridLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:alignmentMode="alignMargins"
+            android:useDefaultMargins="true"
+            android:layout_gravity="center">
+
+            <!-- All buttons use equal layout_weight and size -->
+            <Button
+                android:id="@+id/btnEmi"
+                style="@style/UniformCalcButton"
+                android:text="EMI Calculator" />
+
+
+            <Button
+                android:id="@+id/btnSip"
+                style="@style/UniformCalcButton"
+                android:text="SIP Calculator" />
+
+            <Button
+                android:id="@+id/btnLumpsum"
+                style="@style/UniformCalcButton"
+                android:text="Lumpsum Calculator" />
+
+            <Button
+                android:id="@+id/btnGoal"
+                style="@style/UniformCalcButton"
+                android:text="Goal-Based Calculator" />
+
+            <Button
+                android:id="@+id/btnSwp"
+                style="@style/UniformCalcButton"
+                android:text="SWP Calculator" />
+
+            <Button
+                android:id="@+id/btnPpf"
+                style="@style/UniformCalcButton"
+                android:text="PPF Calculator" />
+
+            <Button
+                android:id="@+id/btnNps"
+                style="@style/UniformCalcButton"
+                android:text="NPS Calculator" />
+
+            <Button
+                android:id="@+id/btnFd"
+                style="@style/UniformCalcButton"
+                android:text="FD Calculator" />
+
+            <Button
+                android:id="@+id/btnRd"
+                style="@style/UniformCalcButton"
+                android:text="RD Calculator" />
+
+            <Button
+                android:id="@+id/btnLoan"
+                style="@style/UniformCalcButton"
+                android:text="Loan Calculator" />
+
+            <Button
+                android:id="@+id/btnInflation"
+                style="@style/UniformCalcButton"
+                android:text="Inflation Calculator" />
+
+            <Button
+                android:id="@+id/btnTax"
+                style="@style/UniformCalcButton"
+                android:text="Tax Saving Calc" />
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lumpsumScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#187A5C"
+    android:padding="16dp"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="16dp"
+        android:background="@drawable/rounded_card_bg"
+        android:elevation="6dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lumpsum Calculator"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Principal -->
+        <EditText
+            android:id="@+id/lumpsumPrincipalInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Principal Amount (₹)"
+            android:inputType="numberDecimal"
+            android:background="@drawable/input_field_bg"
+            android:padding="12dp"
+            android:textColor="#0F0E0E"
+            android:textColorHint="#0F0E0E"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Rate -->
+        <EditText
+            android:id="@+id/lumpsumRateInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Annual Interest Rate (%)"
+            android:inputType="numberDecimal"
+            android:background="@drawable/input_field_bg"
+            android:padding="12dp"
+            android:textColor="#0F0E0E"
+            android:textColorHint="#0F0E0E"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Years -->
+        <EditText
+            android:id="@+id/lumpsumYearsInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Number of Years"
+            android:inputType="number"
+            android:background="@drawable/input_field_bg"
+            android:padding="12dp"
+            android:textColor="#0F0E0E"
+            android:textColorHint="#0F0E0E"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Calculate Button -->
+        <Button
+            android:id="@+id/calculateLumpsumBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Lumpsum"
+            android:backgroundTint="#34B439"
+            android:textColor="#FFFFFF"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Result -->
+        <TextView
+            android:id="@+id/lumpsumResult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Lumpsum Maturity Amount will appear here"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#0D0101"
+            android:layout_marginBottom="8dp" />
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back"
+            android:layout_marginTop="16dp"
+            android:layout_marginStart="16dp" />
+
+
+    </LinearLayout>
+</ScrollView>
